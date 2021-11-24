@@ -1,5 +1,11 @@
 Experiment with formatting won't benefit from some of our doc tooling capabilities.
 
+# Contents
+1. [Misc formats](#Misc-formats)
+1. [Linked text](#Linked-text)
+1. [Table formats](#Table-formats)
+1. [Fenced code block](#Fenced-code-block)
+
 # H1 title
 ## H2 title
 ### H3 title
@@ -17,7 +23,10 @@ Do I want to configure a GitHub Pages theme?
 
 _Italic_ text
 
-Linked text()
+## Linked text
+[VPC API](https://cloud.ibm.com/apidocs/vpc)
+
+[john.doe@example.com](mailto:john.doe@example.com)
 
 ## Table formats
 
