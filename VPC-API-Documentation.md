@@ -72,3 +72,6 @@ authenticator = IAMAuthenticator('apikey')
 service = VpcV1(authenticator=authenticator)
 service.set_service_url('https://eu-gb.iaas.cloud.ibm.com/v1')
 ```
+
+## Image
+![A saucy lamb](https://github.com/kparr/wiki-pub/blob/main/do-what-i-want.png)
