@@ -5,6 +5,7 @@ Experiment with formatting won't benefit from some of our doc tooling capabiliti
 1. [Linked text](#Linked-text)
 1. [Table formats](#Table-formats)
 1. [Fenced code block](#Fenced-code-block)
+1. [Image](#image)
 
 # H1 title
 ## H2 title
